@@ -9,6 +9,10 @@ Automated Camera Health Monitor checks the cameras across a facility and flags t
 3. **Document the cameras that need service.** An operator can generate a printable PDF of the diagnostic results. The report includes camera identifiers, such as the IP address and available serial and model numbers, alongside the check results and an error indicator.
 4. **Create a service ticket.** In the facility workflow, a failed check triggers a service ticket. The technician needs three details: **where the camera is located, when it was last checked, and what error it returned**. The camera identifier links the diagnostic report to its location in the facility inventory. This repository supplies the monitoring and reporting components. Automatic ticket submission requires an integration with the facility’s service desk.
 
+## Technology stack
+
+The original application was built with Python, JavaScript, MongoDB, Node.js, React.js, and Express. In this public repository, the React.js dashboard displays camera status and reports. The JavaScript backend runs on Node.js, serves the API through Express, and uses Mongoose to store check results in MongoDB.
+
 ## Running locally
 
 Install the server and client dependencies and run `npm run dev` from the project root. Configure the server database with `MONGODB_URI`. Set `VMS_INVENTORY_FILE` to a local JSON inventory outside the repository. With no inventory configured, the dashboard has no devices to check.
