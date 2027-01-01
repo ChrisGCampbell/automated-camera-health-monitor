@@ -1,0 +1,16 @@
+/* App.css */
+
+/* Global Styles */
+.headerWrap {
+    width:100%;
+    margin:0 0;
+}
+
+header {
+    background-color:#262626;
+
+}
+
+body {
+    background-color: #262626;
+}

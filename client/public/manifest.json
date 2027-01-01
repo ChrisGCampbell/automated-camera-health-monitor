@@ -1,0 +1,8 @@
+{
+  "short_name": "Camera Monitor",
+  "name": "Automated Camera Health Monitor",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

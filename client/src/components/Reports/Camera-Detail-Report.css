@@ -1,0 +1,134 @@
+.normal {
+    font-style: normal !important;
+    font-weight: normal !important;
+}
+
+.bold {
+    font-weight:bold;
+}
+
+.search{
+    margin-top: -20px;
+    margin-left: 20px;
+}
+
+
+
+.marginTop {
+    margin-top: 2%;
+}
+
+/*input[type="radio"]{*/
+    /*margin: 0 5px 10px 0px;*/
+/*}*/
+
+.bold {
+    font-weight: bolder;
+}
+
+.titleMargin {
+    margin-top: -3%;
+    margin-bottom: 10%;
+}
+
+.GTYellow {
+    background-color: #FFCC00;
+    text-align: center;
+
+}
+
+ul#details li {
+    display:inline;
+}
+
+td {
+    text-align: center;
+}
+
+thead {
+    margin-top:15px;
+    text-align: center;
+
+}
+
+.ml {
+    margin-left: 10px;
+}
+
+.warning {
+    background-color:#FF8C00;
+}
+
+.datepickerFields {
+    width:100px;
+}
+
+
+
+.title {
+    text-align:center;
+    margin-top:10px;
+    margin-bottom:30px;
+    font-weight: bold;
+}
+
+.box1 {
+    width:280px;
+    padding-left:0em;
+    text-align:left;
+}
+
+
+.box2 {
+    width:100%;
+    text-align:center;
+    align-content:center;
+}
+
+.btn-toolbar {
+    display: inline-block;
+    width:80%;
+    align-content:left;
+    margin:0px;
+    padding:0px;
+}
+
+.bottom-data {
+    text-align:center;
+}
+
+.box3 {
+    width:100%;
+    margin-top:50px;
+}
+
+.generateReport {
+    color: #007bff;
+    border: 1px solid;
+    padding: 10px;
+    box-shadow: 2px 2px;
+}
+
+.box4 {
+    text-align:center;
+    align-content:center;
+    width:100%;
+}
+
+.files {
+    margin-left:-10px;
+}
+
+.loading {
+    margin-right:.5em;
+    margin-left:.5em;
+}
+
+.btn-toolbar {
+    width:105%;
+}
+
+.textColor {
+    color:#000000;
+    font-weight: bold;
+}

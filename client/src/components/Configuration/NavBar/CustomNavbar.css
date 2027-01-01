@@ -1,0 +1,130 @@
+/*CustomNarBar Css*/
+
+/* brand color */
+.brand > a {
+    color:white;
+    text-shadow: 2px 2px #000000;
+    font-weight:bold;
+}
+
+span.brand.navbar-brand {
+    margin-left: 15px;
+}
+
+/*!* style navbar links *!*/
+a.nav-link:link,a.nav-link:visited {
+    color: #000000 !important;
+}
+
+.navbar-nav  {margin-top:10px;}
+
+/*!* background color *!*/
+nav.navbar, .navbar-default { background-color: #EAAA00 !important; border-bottom: 1px solid #262626; }
+
+.subtitle{
+    font-size:10px;
+    font-family: 'Open Sans', sans-serif;
+    font-weight:bold;
+    color:white;
+    border-radius: 25px;
+    padding: 2px 5px;
+    background:#c28800;
+
+}
+
+@media only screen and (max-width:991px){
+    .navbar-toggler {
+        margin-right:10%;
+    }
+}
+
+/*span.brand.navbar-brand {*/
+    /*position:relative;*/
+    /*right:5em;*/
+    /*!*font-size:1.7em;*!*/
+    /*text-shadow: 2px 2px #000000;*/
+/*}*/
+
+
+.brand > a:hover {
+    text-decoration: none;
+}
+
+/*!* adjust margin of navbar *!*/
+
+/*.adjust-header  {*/
+    /*margin-right: 200px;*/
+/*}*/
+
+
+/*nav button{*/
+    /*!*position:relative;*!*/
+    /*!*right:.5em;*!*/
+    /*bottom: 2em;*/
+/*}*/
+
+
+/*.navWrap {*/
+    /*margin:0 0;*/
+/*}*/
+
+/*@media only screen and (min-width:411px) and (max-width:425px){*/
+    /*button[aria-controls] {*/
+        /*position:relative;*/
+    /*}*/
+/*}*/
+
+/*@media only screen and (min-width:321px) and (max-width:410px){*/
+    /*button[aria-controls] {*/
+        /*position:absolute;*/
+    /*}*/
+    /*.navbar-toggler {*/
+        /*padding:0;*/
+    /*}*/
+/*}*/
+
+
+/*@media only screen and (min-width:0) and (max-width:320px){*/
+    /*button[aria-controls] {*/
+        /*position:absolute;*/
+    /*}*/
+    /*.navbar-toggler {*/
+        /*padding:0;*/
+    /*}*/
+
+
+/*}*/
+
+/*@media only screen and (min-width:0) and (max-width:190px){*/
+    /*button[aria-controls] {*/
+        /*position:absolute;*/
+    /*}*/
+    /*.navbar-toggler {*/
+        /*padding:0;*/
+    /*}*/
+
+    /*.brand > a {*/
+        /*font-size:.5em;*/
+    /*}*/
+/*}*/
+
+@media only screen and (max-width:768px){
+    nav.navbar, .navbar-default { background-color: #FFFFFF !important; border-bottom: 1px solid #262626; }
+
+    .subtitle{
+        font-size:10px;
+        font-family: 'Open Sans', sans-serif;
+        font-weight:bold;
+        color:white;
+        border-radius: 25px;
+        padding: 2px 5px;
+        background:#000000;
+    }
+
+    .brand > a {
+        color:#000000;
+        text-shadow: 2px 2px #fff;
+        font-weight:bold;
+    }
+
+}

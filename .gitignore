@@ -1,0 +1,11 @@
+/node_modules
+.idea/
+/client/node_modules
+
+.env
+.env-*
+.env.*
+/camera*.json
+/six.json
+/bad-ips.txt
+/inventory.local.json
